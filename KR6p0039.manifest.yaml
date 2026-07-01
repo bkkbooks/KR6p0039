@@ -1,0 +1,134 @@
+canonical_identifier: bkk:krp/KR6p0039/v1
+canonical_location: https://kanripo.org/bkk/KR6p0039/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 釋淨土群疑論
+  identifiers:
+    alt_id:
+    - T47n1960
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T47/T47n1960.xml
+    old_id: T47n1960
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 原
+  label: 原
+  source_xml_id: wit2
+- short: 敦
+  label: 敦
+  source_xml_id: wit3
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0039_000.yaml, hash: 'sha256:854474d1ab13d8dc09215c6389e98b69fac432ba7336997d5be0c68d95d73342'}
+  - {seq: 1, filename: KR6p0039_001.yaml, hash: 'sha256:e77c7e65c3f7a9abc0aea4c2ce96d907ed8d4061b0b7ccddc2cae22b60decfe5'}
+  - {seq: 2, filename: KR6p0039_002.yaml, hash: 'sha256:ed9c40f35f5358d9ac1458aa44304d6746d3d905ef7c3e113ee9034e90016397'}
+  - {seq: 3, filename: KR6p0039_003.yaml, hash: 'sha256:584fd8ae7bcbcc46b1b4929134220b172e1e64750cc5aa4bf023c0ebfbdcab12'}
+  - {seq: 4, filename: KR6p0039_004.yaml, hash: 'sha256:29db42e7b717383bba0ddb52a80a57ba2d579bcf036f554115778c3f48a074b5'}
+  - {seq: 5, filename: KR6p0039_005.yaml, hash: 'sha256:7ee5c6f6fbdf1c63aa14836dcae0a8d06a97f6ca86f3ada101419ad8722d35b5'}
+  - {seq: 6, filename: KR6p0039_006.yaml, hash: 'sha256:03eee87294771c6144b8306e68c37f1a0f19e991b45427814d940c036e786efe'}
+  - {seq: 7, filename: KR6p0039_007.yaml, hash: 'sha256:a0a4d16b9078d1aee4bda1b2aead3c117c10c0cdc4d2c9dec654fc8894f09cc9'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6p0039_000.markers.yaml, hash: 'sha256:763951b490b54fe2c942744c21201950486262684ee75923cc7ff52bca35fc25'}
+  - {seq: 1, role: markers, filename: assets/KR6p0039_001.markers.yaml, hash: 'sha256:557f9da740e44b53577e0cac1f4c47204d64fc157b549337466b0abfd4850a60'}
+  - {seq: 2, role: markers, filename: assets/KR6p0039_002.markers.yaml, hash: 'sha256:638b2920abef48e37616c0a9a511d9e62d0c50e280d049770f562ba27c0e68e4'}
+  - {seq: 3, role: markers, filename: assets/KR6p0039_003.markers.yaml, hash: 'sha256:f600840cba4e9ea6a59cf6584271b1383e662eb390ee0bc24ce06fa6ef1130c0'}
+  - {seq: 4, role: markers, filename: assets/KR6p0039_004.markers.yaml, hash: 'sha256:aa9d69eaf9ee5949523547a242dc7fe1f039a5055f93751043ee101b8b6569de'}
+  - {seq: 5, role: markers, filename: assets/KR6p0039_005.markers.yaml, hash: 'sha256:996b9d5c8d09a91cbd3d24e83786658f8fa0252b6d245f9ec8424a4a9921c44d'}
+  - {seq: 6, role: markers, filename: assets/KR6p0039_006.markers.yaml, hash: 'sha256:b361a774d257877a970215538f8d549bf24c31ac882ff6d611e4678061c0de0d'}
+  - {seq: 7, role: markers, filename: assets/KR6p0039_007.markers.yaml, hash: 'sha256:ad32f5c692d1f8428bbcaa4d82278f78926afc245a55be5c6d79d626e6dffd93'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6p0039_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 釋淨土群疑論序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0039_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 8558
+  label: 釋淨土群疑論卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0039_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 9349
+  label: 釋淨土群疑論卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0039_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 9470
+  label: 釋淨土群疑論卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0039_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 9278
+  label: 釋淨土群疑論卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0039_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 9136
+  label: 釋淨土群疑論卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0039_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 9358
+  label: 釋淨土群疑論卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6p0039_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 9735
+  label: 釋淨土群疑論卷第七
+  type: juan
+  level: 1
+hash: sha256:30ada9f5e12019652f8228801d20e508146b375f595782df376c900b6b7ad66e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

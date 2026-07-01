@@ -1,0 +1,120 @@
+canonical_identifier: bkk:krp/KR6p0039/T/v1
+canonical_location: https://kanripo.org/bkk/KR6p0039/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 釋淨土群疑論
+  identifiers:
+    krp: KR6p0039
+    cbeta: T47n1960
+    cbeta_old_id: T47n1960
+    authorityid: CA0003133
+    json_key: T1960
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T47/T47n1960.xml
+    old_id: T47n1960
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0039_000-T.yaml, hash: 'sha256:8dc4e2b22e6039cb60772fa668c23bd027406c02059e50b7626831c88a6235a5'}
+  - {seq: 1, filename: KR6p0039_001-T.yaml, hash: 'sha256:005ea29646f0787fa51f16f9518b30659651b3ddf00a89017902ae433405d8a5'}
+  - {seq: 2, filename: KR6p0039_002-T.yaml, hash: 'sha256:979eadd8e739d9df30f2f5c7543f69fa0338c632373ed3697f29bda1e646c95d'}
+  - {seq: 3, filename: KR6p0039_003-T.yaml, hash: 'sha256:c049aa613b26d3b5df672f71b8e7658996d24a1a55bee1fa539af935bb57e103'}
+  - {seq: 4, filename: KR6p0039_004-T.yaml, hash: 'sha256:8241d63d1fdf0a438fbfc4076633269eaa9d0323d9bb76a5703763b98ba57979'}
+  - {seq: 5, filename: KR6p0039_005-T.yaml, hash: 'sha256:719403c708525feb4d3b9162df547e4dca6bc097c4e1e752990c6d874d1797c4'}
+  - {seq: 6, filename: KR6p0039_006-T.yaml, hash: 'sha256:cffdc6df3e1a18feeb9260e24c5ebbf0a70e772e3c7440a3a9d9991fa8260175'}
+  - {seq: 7, filename: KR6p0039_007-T.yaml, hash: 'sha256:31583d8ced56594f29b145621125f4dd9b6374534a56b0e3e22fd7725775f4a2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6p0039_000-T.markers.yaml, hash: 'sha256:23327a50d3d71b6f15f3c16621d4b54ff9287387b0dce40a2540a72153ad3628'}
+  - {seq: 1, role: markers, filename: assets/KR6p0039_001-T.markers.yaml, hash: 'sha256:498832aa31c68fb18833f8bc8405f941e280bd1f744caf1302a2cfd2f73b7ef9'}
+  - {seq: 2, role: markers, filename: assets/KR6p0039_002-T.markers.yaml, hash: 'sha256:3536f8caa5a1d623fa0879bd6e3707520455edf8917c44148d8047ca8c7ab93d'}
+  - {seq: 3, role: markers, filename: assets/KR6p0039_003-T.markers.yaml, hash: 'sha256:27bc87f54194c13c2a0336fdb6b374ed5b1c18fbd6acca9fedb6352987a08554'}
+  - {seq: 4, role: markers, filename: assets/KR6p0039_004-T.markers.yaml, hash: 'sha256:4d2418eb490b5405b3e7706b414a932bb0fe555a47ec1ce11daf4b6f708fcef3'}
+  - {seq: 5, role: markers, filename: assets/KR6p0039_005-T.markers.yaml, hash: 'sha256:61ec93cf8e2b7b033dc9a3e117a58edb4919b93ca099fbc302cc77426e9891d1'}
+  - {seq: 6, role: markers, filename: assets/KR6p0039_006-T.markers.yaml, hash: 'sha256:d809a29d9d924699e7acc19a3bf3ebbe071c0fef84c63986c9607688a2b70d8a'}
+  - {seq: 7, role: markers, filename: assets/KR6p0039_007-T.markers.yaml, hash: 'sha256:b297c8f379816a3c2497e3753cd7fe656492d6fbe1a44ec35f5495c3095a8aae'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6p0039_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 釋淨土群疑論序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0039_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 8558
+  label: 釋淨土群疑論卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0039_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 9349
+  label: 釋淨土群疑論卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0039_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 9470
+  label: 釋淨土群疑論卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0039_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 9278
+  label: 釋淨土群疑論卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0039_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 9136
+  label: 釋淨土群疑論卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0039_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 9358
+  label: 釋淨土群疑論卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6p0039_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 9735
+  label: 釋淨土群疑論卷第七
+  type: juan
+  level: 1
+hash: sha256:dd08be209c51b1586c0a652ffaf049db230e239202c43591c982b976e7aeaf80
