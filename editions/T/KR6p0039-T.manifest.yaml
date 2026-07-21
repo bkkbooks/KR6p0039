@@ -19,7 +19,7 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6p0039_000-T.yaml, hash: 'sha256:8dc4e2b22e6039cb60772fa668c23bd027406c02059e50b7626831c88a6235a5'}
+  - {seq: 0, filename: KR6p0039_000-T.yaml, hash: 'sha256:638c148fd21827dba9e99f41f54526401af5760cd1b22826b4b670a86e0b2c32'}
   - {seq: 1, filename: KR6p0039_001-T.yaml, hash: 'sha256:005ea29646f0787fa51f16f9518b30659651b3ddf00a89017902ae433405d8a5'}
   - {seq: 2, filename: KR6p0039_002-T.yaml, hash: 'sha256:979eadd8e739d9df30f2f5c7543f69fa0338c632373ed3697f29bda1e646c95d'}
   - {seq: 3, filename: KR6p0039_003-T.yaml, hash: 'sha256:c049aa613b26d3b5df672f71b8e7658996d24a1a55bee1fa539af935bb57e103'}
@@ -28,7 +28,7 @@ assets:
   - {seq: 6, filename: KR6p0039_006-T.yaml, hash: 'sha256:cffdc6df3e1a18feeb9260e24c5ebbf0a70e772e3c7440a3a9d9991fa8260175'}
   - {seq: 7, filename: KR6p0039_007-T.yaml, hash: 'sha256:31583d8ced56594f29b145621125f4dd9b6374534a56b0e3e22fd7725775f4a2'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6p0039_000-T.markers.yaml, hash: 'sha256:23327a50d3d71b6f15f3c16621d4b54ff9287387b0dce40a2540a72153ad3628'}
+  - {seq: 0, role: markers, filename: assets/KR6p0039_000-T.markers.yaml, hash: 'sha256:44c31a4db7efb24667bd9c40f045d835ca69773cb02c28b821c6fc35bf93874a'}
   - {seq: 1, role: markers, filename: assets/KR6p0039_001-T.markers.yaml, hash: 'sha256:498832aa31c68fb18833f8bc8405f941e280bd1f744caf1302a2cfd2f73b7ef9'}
   - {seq: 2, role: markers, filename: assets/KR6p0039_002-T.markers.yaml, hash: 'sha256:3536f8caa5a1d623fa0879bd6e3707520455edf8917c44148d8047ca8c7ab93d'}
   - {seq: 3, role: markers, filename: assets/KR6p0039_003-T.markers.yaml, hash: 'sha256:27bc87f54194c13c2a0336fdb6b374ed5b1c18fbd6acca9fedb6352987a08554'}
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0039_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 釋淨土群疑論序
@@ -117,4 +117,4 @@ table_of_contents:
   label: 釋淨土群疑論卷第七
   type: juan
   level: 1
-hash: sha256:dd08be209c51b1586c0a652ffaf049db230e239202c43591c982b976e7aeaf80
+hash: sha256:64361192f0a1da06238427ca07d50fa0deb45f81b04a3e6cda8b4736186a1b37
